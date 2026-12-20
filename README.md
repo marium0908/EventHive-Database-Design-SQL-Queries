@@ -110,7 +110,7 @@ All four queries are written in `queries.sql`, in order, and each one is labelle
 
 ## Viva Video
 
-`<video URL>`
+[EventHive Viva Videos](https://drive.google.com/drive/folders/13v9bQCQph3k6AwF5T1bn9N6YLpw4S7pq)
 
 ## Conclusion
 
